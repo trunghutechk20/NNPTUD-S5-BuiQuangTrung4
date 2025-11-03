@@ -1,0 +1,21 @@
+{
+  "name": "nnptud-final-role-fake-auth",
+  "version": "1.0.0",
+  "description": "NNPTUD final project with fake auth roles for testing (User/Role/Product/Category)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "B\u00f9i Quang Trung - 2011063300",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "dotenv": "^16.3.1",
+    "bcrypt": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
